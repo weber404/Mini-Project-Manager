@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+@theme {
+  --color-bg-main: #111111;
+  --color-bg-sidebar: #1C1C1C;
+  --color-bg-header: #1C1C1C;
+  --color-bg-card: #1D1D1D;
+  --color-bg-input: #252525;
+  --color-border-subtle: #303030;
+  --color-text-primary: #F5F5F5;
+  --color-text-secondary: #A1A1AA;
+  --color-text-muted: #71717A;
+  --color-accent-primary: #5EEAD4;
+  --color-accent-secondary: #38BDF8;
+  --color-accent-active-bg: #293431;
+  --color-status-success: #34D399;
+  --color-status-warning: #FBBF24;
+  --color-status-danger: #F87171;
+}
+
+@layer base {
+  :root {
+    --bg-main: #111111;
+    --bg-sidebar: #1C1C1C;
+    --bg-header: #1C1C1C;
+    --bg-card: #1D1D1D;
+    --bg-input: #252525;
+    --border-subtle: #303030;
+    --text-primary: #F5F5F5;
+    --text-secondary: #A1A1AA;
+    --text-muted: #71717A;
+    --accent-primary: #5EEAD4;
+    --accent-secondary: #38BDF8;
+    --accent-active-bg: #293431;
+    --status-success: #34D399;
+    --status-warning: #FBBF24;
+    --status-danger: #F87171;
+
+    --background: #111111;
+    --foreground: #F5F5F5;
+    --card: #1D1D1D;
+    --card-foreground: #F5F5F5;
+    --border: #303030;
+    --primary: #5EEAD4;
+    --primary-foreground: #111111;
+  }
+
+  html {
+    font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    color-scheme: dark;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    min-height: 100vh;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  ::selection {
+    background-color: rgba(94, 234, 212, 0.25);
+    color: #F5F5F5;
+  }
+}
