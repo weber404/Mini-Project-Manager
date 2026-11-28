@@ -6,38 +6,12 @@ import {
   FolderKanban,
   CheckSquare,
 } from "lucide-react";
+import LandingHeader from "@/components/layout/LandingHeader";
 
 export default function Home() {
   return (
     <div className="min-h-screen bg-[#111111] text-[#F5F5F5] flex flex-col">
-      {/* Minimal Public Header */}
-      <header className="h-[74px] border-b border-[#303030] bg-[#1C1C1C]">
-        <div className="max-w-6xl mx-auto h-full px-6 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-xl bg-[#293431] border border-[#5EEAD4]/25 flex items-center justify-center text-[#5EEAD4]">
-              <FolderKanban className="w-5 h-5" />
-            </div>
-            <span className="text-[15px] font-semibold tracking-tight text-[#F5F5F5]">
-              Mini Project Manager
-            </span>
-          </Link>
-
-          <div className="flex items-center gap-3">
-            <Link
-              href="/login"
-              className="px-4 py-2 rounded-xl text-[14px] font-medium text-[#A1A1AA] hover:text-[#F5F5F5] hover:bg-[#252525] transition-colors"
-            >
-              Sign In
-            </Link>
-            <Link
-              href="/signup"
-              className="px-4 py-2 rounded-xl text-[14px] font-medium text-[#111111] bg-[#5EEAD4] hover:bg-[#5EEAD4]/90 transition-colors"
-            >
-              Get Started
-            </Link>
-          </div>
-        </div>
-      </header>
+      <LandingHeader />
 
       {/* Hero Section */}
       <main className="flex-1 max-w-5xl mx-auto px-6 pt-20 pb-24 text-center">
